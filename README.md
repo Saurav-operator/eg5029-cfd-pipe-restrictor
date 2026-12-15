@@ -147,6 +147,6 @@ The 16 tests pin the benchmark to the values published in the report: friction f
 
 ## Author
 
-Saurav Thapa — BEng Mechanical Engineering, University of East London. Module leader: Kalok Lee.
+Saurav Thapa — BEng Mechanical Engineering, University of East London. 
 
 Full report: [EG5029 Thermofluids Dynamics, Coursework 2 — CFD Analysis of Flow Through a Pipe Restrictor](docs/cfd-report-EG5029-CW2.pdf).
