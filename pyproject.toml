@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eg5029-cfd-pipe-restrictor"
+version = "1.0.0"
+description = "CFD analysis of flow through a pipe restrictor: SOLIDWORKS Flow Simulation study with a validated Python pipe-flow benchmark"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Saurav Thapa" }]
+keywords = ["fluid-mechanics", "pipe-flow", "reynolds-number", "darcy-weisbach", "colebrook", "engineering"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Education",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[tool.setuptools]
+packages = ["pipe_flow"]
