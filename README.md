@@ -10,7 +10,7 @@ The pipeline is 5 mm steel wall with an 80 mm bore for 300 mm, a 60 mm bore for 
 
 The case was solved in SOLIDWORKS Flow Simulation 2025 as a steady, three-dimensional internal flow with the k–ε turbulence model and wall functions, on the automatic level-4 mesh specified by the brief. The same case was then calculated by hand from Darcy–Weisbach friction, Colebrook friction factors and standard minor-loss coefficients, so that the CFD result could be checked against pipe-flow theory.
 
-The two agree on the physics and differ by 20% on the flow rate. That gap, and where it comes from, is the substance of the study. The full report is in [`docs/`](docs/cfd-report-EG5029-CW2.pdf).
+The two agree on the physics and differ by 20% on the flow rate. That gap, and where it comes from, is the substance of the study. The full report is in [`docs/`](docs/cfd-report-EG5029-CW2.pdf), and the SOLIDWORKS part used to build the geometry is in [`cad/`](cad/).
 
 ## Results at a glance
 
@@ -33,6 +33,8 @@ The contraction accelerates the flow to a vena contracta well above the 9.5 m/s 
 
 ```
 eg5029-cfd-pipe-restrictor/
+├── cad/
+│   └── EG5029_u3231709_CW2-1.SLDPRT  # SOLIDWORKS part for the pipe and restrictor
 ├── docs/
 │   └── cfd-report-EG5029-CW2.pdf    # full coursework report
 ├── figures/                         # figures extracted from the report
